@@ -1,0 +1,366 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8"><meta name="robots" content="noindex">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Отвес: дома и бани под ключ под Екатеринбургом</title>
+<meta name="description" content="Каркасные, брусовые и газобетонные дома и бани под ключ в Свердловской области. Смета по этапам, оплата за то, что уже построено. Демо-сайт.">
+<meta name="theme-color" content="#16211c">
+<link rel="icon" href="./favicon.svg" type="image/svg+xml">
+<link rel="preload" href="./fonts/fira-sans-extra-condensed-600-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="./fonts/golos-text-400_700-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" as="image" href="./renders/hero-m.webp" media="(max-width: 560px)" fetchpriority="high">
+<link rel="preload" as="image" href="./renders/hero-1600.webp" imagesrcset="renders/hero-1600.webp 1600w, renders/hero-2400.webp 1920w" imagesizes="100vw" media="(min-width: 561px)" fetchpriority="high">
+<meta property="og:title" content="Отвес: дома и бани под ключ">
+<meta property="og:description" content="Демо-сайт строительной компании: дом собирается при прокрутке, смета считается вместе с ним.">
+<meta property="og:image" content="renders/og.jpg">
+  <script type="module" crossorigin src="./assets/index-Dj14GPPh.js"></script>
+  <link rel="stylesheet" crossorigin href="./assets/index-eo-DtbU6.css">
+</head>
+<body>
+<a class="skip" href="#main">К содержанию</a>
+
+<p class="demo"><span class="wrap">Демо-сайт: цены и контакты условные. Компания вымышлена, сайт сделан для портфолио.</span></p>
+
+<header class="hdr" id="top">
+  <div class="wrap hdr-in">
+    <a class="logo" href="#top" aria-label="Отвес, на главную">
+      <svg class="logo-mark" viewBox="0 0 24 40" aria-hidden="true"><path d="M12 0v19" /><path d="M12 19l7 9-7 11-7-11z" /></svg>
+      <span class="logo-word">Отвес</span>
+      <span class="logo-sub">дома и бани под ключ<br>Екатеринбург и область</span>
+    </a>
+    <nav class="nav" id="nav" aria-label="Разделы">
+      <a href="#build">Как строим</a>
+      <a href="#config">Конструктор</a>
+      <a href="#projects">Проекты</a>
+      <a href="#turnkey">Под ключ</a>
+      <a href="#schedule">Сроки и оплата</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+    <a class="hdr-phone" href="#contact">[ваш телефон]</a>
+    <a class="btn btn-p hdr-cta" href="#contact">Выезд на участок</a>
+    <button class="burger" type="button" aria-expanded="false" aria-controls="nav"><span class="sr">Меню</span><i></i><i></i></button>
+  </div>
+</header>
+
+<main id="main">
+
+<!-- ═══ Первый экран: готовый дом, отрендеренный нашим же 3D-движком ═══ -->
+<section class="hero" aria-labelledby="h1">
+ <div class="hero-top">
+  <picture class="hero-pic">
+    <source media="(max-width: 560px)" srcset="renders/hero-m.webp" width="780" height="1100">
+    <img src="./renders/hero-1600.webp" srcset="renders/hero-1600.webp 1600w, renders/hero-2400.webp 1920w" sizes="100vw" width="1600" height="827" alt="Одноэтажный каркасный дом «Исеть» с крытой террасой и витражом в фронтоне, вечер, в окнах горит свет. 3D-визуализация." fetchpriority="high" draggable="false">
+  </picture>
+  <div class="wrap hero-in">
+    <h1 id="h1">Дом, который видно до договора</h1>
+    <div class="hero-row">
+      <p class="hero-lead">Прокрутите страницу: дом соберётся по этапам, а смета посчитается вместе с ним.</p>
+      <div class="hero-act">
+        <a class="btn btn-p" href="#config">Собрать свой дом</a>
+        <a class="btn btn-s" href="#build">Смотреть сборку</a>
+      </div>
+    </div>
+  </div>
+ </div>
+  <dl class="wrap hero-facts">
+    <div><dt>Дом 120 м²</dt><dd>от 22 недель</dd></div>
+    <div><dt>Баня 6×4</dt><dd>от 10 недель</dd></div>
+    <div><dt>Оплата</dt><dd>по этапам, 5 платежей</dd></div>
+    <div><dt>Работаем</dt><dd>до 120 км от ЕКАД</dd></div>
+  </dl>
+</section>
+
+<!-- ═══ Сигнатура: сборка дома при прокрутке + смета по этапам ═══ -->
+<section class="build" id="build" aria-labelledby="build-h">
+  <div class="build-sticky">
+    <div class="stage" id="stage-build">
+      <div class="stage-stills" aria-hidden="true">
+        <img data-still="0" src="./renders/stage-1.webp" alt="" width="1600" height="900" loading="lazy" decoding="async" draggable="false">
+      </div>
+    </div>
+    <aside class="ledger" aria-live="polite">
+      <h2 id="build-h">Семь этапов и цена каждого</h2>
+      <p class="ledger-proj" id="ledger-proj">Дом «Исеть», 108 м², каркас</p>
+      <ol class="ledger-list" id="ledger-list"></ol>
+      <div class="ledger-total">
+        <span>Построено на</span>
+        <b id="ledger-sum">0 ₽</b>
+        <span class="ledger-of" id="ledger-of">из 0 ₽</span>
+      </div>
+      <div class="ledger-now" id="ledger-now">
+        <h3 id="now-name">Участок</h3>
+        <p id="now-text">Перед стартом геодезист выносит оси дома, а мы проверяем грунт и подъезд для бетономешалки.</p>
+        <p class="now-check" id="now-check"></p>
+      </div>
+      <p class="ledger-note">Условный демо-расчёт для выбранной комплектации. Её можно поменять в конструкторе ниже.</p>
+    </aside>
+    <div class="build-ticks" aria-hidden="true" id="build-ticks"></div>
+  </div>
+  <div class="build-static" id="build-static" hidden></div>
+</section>
+
+<!-- ═══ Конструктор ═══ -->
+<section class="config" id="config" aria-labelledby="config-h">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="config-h">Соберите свой дом: модель и смета меняются сразу</h2>
+      <p>Меняется сама модель: этажность, стены, кровля, терраса. Цена пересчитывается на каждый щелчок.</p>
+    </header>
+  </div>
+  <div class="wrap config-grid">
+    <div class="viewport" id="stage-config">
+      <img class="viewport-still" id="config-still" data-src="/renders/p-iset.webp" alt="Визуализация выбранного проекта" width="1400" height="1000" loading="lazy" decoding="async" draggable="false">
+      <div class="viewport-facade" id="config-facade" aria-live="polite"></div>
+      <p class="facade-note">Схема по выбранной комплектации: этот браузер не показывает 3D (нет WebGL).</p>
+      <div class="view-btns" role="group" aria-label="Ракурс">
+        <button type="button" data-view="facade" aria-pressed="true">Фасад</button>
+        <button type="button" data-view="side">Сбоку</button>
+        <button type="button" data-view="back">Сзади</button>
+        <button type="button" data-view="top">Сверху</button>
+      </div>
+      <p class="view-hint"><span class="hint-mouse">Тяните мышью, чтобы повернуть</span><span class="hint-touch">Проведите пальцем вбок, чтобы повернуть</span></p>
+    </div>
+    <div class="price" id="price">
+      <p class="price-kicker" id="price-name">Дом «Исеть»</p>
+      <p class="price-total"><b id="price-total">0 ₽</b></p>
+      <p class="price-meta"><span id="price-area">0 м²</span><span id="price-m2">0 ₽ за м²</span><span id="price-weeks">0 недель</span></p>
+      <button type="button" class="btn btn-s" id="compare">Сравнить комплектации</button><div id="comparison" aria-live="polite"></div>
+      <table class="price-rows" id="price-rows" aria-label="Смета по этапам"></table>
+      <p class="price-note">Условный демо-расчёт, не оферта. Точную смету считаем после выезда на участок: грунт, уклон и подъезд меняют фундамент.</p>
+      <a class="btn btn-p btn-wide" href="#contact" id="price-cta">Получить смету на эту комплектацию</a>
+    </div>
+    <form class="controls" id="controls" aria-label="Параметры дома" onsubmit="return false">
+      <fieldset class="ctl ctl-proj">
+        <legend>Проект</legend>
+        <div class="seg seg-proj" id="ctl-project"></div>
+        <label class="range" for="ctl-width"><span>Площадь <output id="out-area">108 м²</output></span>
+          <input type="range" id="ctl-width" min="0" max="4" step="1" value="2">
+          <span class="range-ends"><span id="out-min"></span><span id="out-max"></span></span>
+        </label>
+      </fieldset>
+      <fieldset class="ctl"><legend>Этажность</legend><div class="seg" id="ctl-floors"></div></fieldset>
+      <fieldset class="ctl"><legend>Стены</legend><div class="seg seg-col" id="ctl-wall"></div></fieldset>
+      <fieldset class="ctl"><legend>Кровля</legend><div class="seg seg-col" id="ctl-roof"></div></fieldset>
+      <fieldset class="ctl"><legend>Терраса</legend><div class="seg seg-col" id="ctl-terrace"></div></fieldset>
+    </form>
+  </div>
+</section>
+
+<!-- ═══ Проекты ═══ -->
+<section class="projects" id="projects" aria-labelledby="proj-h">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="proj-h">Шесть проектов, с которых начинают</h2>
+      <p>Каждый можно растянуть по длине, поднять на этаж и поменять стены. Планировку адаптируем под участок без доплаты за проект.</p>
+    </header>
+    <div class="proj-grid">
+      <div class="proj-index" role="tablist" aria-label="Проекты" id="proj-index"></div>
+      <div class="proj-card" id="proj-card" role="tabpanel" aria-live="polite"></div>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Что входит в «под ключ» ═══ -->
+<section class="turnkey" id="turnkey" aria-labelledby="tk-h">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="tk-h">Что входит в «под ключ», а что нет</h2>
+      <p>Три комплектации на примере дома «Исеть» 98 м², каркас. Цены за квадратный метр условные.</p>
+    </header>
+    <div class="tk-scroll" tabindex="0" role="region" aria-label="Таблица комплектаций, прокручивается по горизонтали">
+      <table class="tk">
+        <thead>
+          <tr><th scope="col">Работы</th><th scope="col">Тёплый контур<span id="tk-p1"></span></th><th scope="col">Под чистовую<span id="tk-p2"></span></th><th scope="col" class="tk-on">Под ключ<span id="tk-p3"></span></th></tr>
+        </thead>
+        <tbody>
+          <tr><th scope="row">Утеплённая плита с тёплым полом</th><td>есть</td><td>есть</td><td class="tk-on">есть</td></tr>
+          <tr><th scope="row">Каркас или брус, утеплённые стены, фасад</th><td>есть</td><td>есть</td><td class="tk-on">есть</td></tr>
+          <tr><th scope="row">Кровля с водостоком и снегозадержателями</th><td>есть</td><td>есть</td><td class="tk-on">есть</td></tr>
+          <tr><th scope="row">Окна, входная дверь, отливы</th><td>есть</td><td>есть</td><td class="tk-on">есть</td></tr>
+          <tr><th scope="row">Электрика: щит, кабель, розетки, выключатели</th><td class="tk-no">нет</td><td>разводка без фурнитуры</td><td class="tk-on">полностью</td></tr>
+          <tr><th scope="row">Вода, канализация, котёл или электрокотёл</th><td class="tk-no">нет</td><td>разводка труб</td><td class="tk-on">с подключением</td></tr>
+          <tr><th scope="row">Стены и потолки внутри</th><td class="tk-no">нет</td><td>гипсокартон под покраску</td><td class="tk-on">покраска или вагонка</td></tr>
+          <tr><th scope="row">Полы, двери, санузлы с сантехникой</th><td class="tk-no">нет</td><td class="tk-no">нет</td><td class="tk-on">есть</td></tr>
+          <tr><th scope="row">Терраса, крыльцо, отмостка</th><td>по проекту</td><td>по проекту</td><td class="tk-on">есть</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="tk-out">
+      <h3>Не входит ни в одну комплектацию, считаем отдельно</h3>
+      <ul>
+        <li><b>Подключение электричества 15 кВт</b>По тарифу сетевой компании, заявку подаём вместе с вами</li>
+        <li><b>Скважина и септик</b>Зависят от глубины воды и грунта, считаем после разведки</li>
+        <li><b>Забор, ворота, дорожки по участку</b>Кроме дорожки от крыльца</li>
+        <li><b>Кухня, мебель, техника</b>Подскажем, куда заложить выводы под неё</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ От чего зависит цена ═══ -->
+<section class="factors" aria-labelledby="f-h">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="f-h">Куда уходят деньги и что сдвигает цену</h2>
+      <p>Слева структура сметы для комплектации из конструктора, справа то, что чаще всего меняет итог после выезда на участок.</p>
+    </header>
+    <div class="f-grid">
+      <figure class="f-bar">
+        <div class="bar" id="f-bar" role="img" aria-label="Доли этапов в смете"></div>
+        <figcaption><ul class="bar-legend" id="f-legend"></ul></figcaption>
+      </figure>
+      <dl class="f-list">
+        <div><dt>Грунт и уклон участка</dt><dd><b>до +12 %</b>Торф, высокие грунтовые воды или перепад больше метра: плита меняется на сваи с ростверком.</dd></div>
+        <div><dt>Материал стен</dt><dd><b>до +25 %</b>Клеёный брус дороже каркаса, но сухой и не требует фасада: стена остаётся деревом.</dd></div>
+        <div><dt>Остекление</dt><dd><b>27 500 ₽ за м²</b>Каждое панорамное окно 2,4×2,4 м добавляет около 160 000 ₽ к смете.</dd></div>
+        <div><dt>Второй свет и витражи</dt><dd><b>+3–6 %</b>Нет перекрытия над гостиной, зато больше стекла и выше стропильная система.</dd></div>
+        <div><dt>Удалённость</dt><dd><b>с 60-го км</b>Доставка материалов и выезды бригады считаются отдельно после 60 км от ЕКАД.</dd></div>
+      </dl>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Сроки и оплата ═══ -->
+<section class="schedule" id="schedule" aria-labelledby="s-h">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="s-h"><span id="s-weeks">22</span> недели от плиты до ключей</h2>
+      <p>График для комплектации из конструктора. Платите пятью частями и только за этапы, которые уже стоят на участке.</p>
+    </header>
+    <div class="gantt" id="gantt" role="img" aria-label="График строительства по неделям"></div>
+    <ol class="pay" id="pay"></ol>
+  </div>
+</section>
+
+<!-- ═══ Изнутри: атмосфера, фото Unsplash ═══ -->
+<section class="inside" aria-labelledby="in-h">
+  <div class="wrap">
+    <header class="sec-head">
+      <h2 id="in-h">Что вы получаете внутри</h2>
+      <p>Фотографии с Unsplash, для настроения: это не наши объекты. В подписях то, что мы делаем в этих зонах.</p>
+    </header>
+    <div class="in-grid">
+      <figure class="in-a">
+        <img src="./photos/living.webp" alt="Гостиная с дровяной печью и поленницей у стены" width="1100" height="1375" loading="lazy" decoding="async">
+        <figcaption><b>Гостиная с печью.</b> Под печь закладываем фундамент в плите и сэндвич-дымоход через перекрытие заранее, а не после отделки.</figcaption>
+      </figure>
+      <figure class="in-b">
+        <img src="./photos/sauna.webp" alt="Парная из дерева с каменкой и широкими полками" width="1400" height="933" loading="lazy" decoding="async">
+        <figcaption><b>Парная.</b> Фольгированный утеплитель, вагонка из термоосины, полки из абаша, вытяжка под потолком и приток у печи.</figcaption>
+      </figure>
+      <figure class="in-c">
+        <img src="./photos/frame.webp" alt="Деревянный каркас дома с балками и стойками на солнце" width="1400" height="933" loading="lazy" decoding="async">
+        <figcaption><b>Каркас до обшивки.</b> Этот этап мы показываем на приёмке: шаг стоек, ригели над окнами, узлы крепления.</figcaption>
+      </figure>
+      <figure class="in-d">
+        <img src="./photos/banya.webp" alt="Небольшая тёмная баня в осеннем лесу, у крыльца опавшие листья" width="800" height="1000" loading="lazy" decoding="async">
+        <figcaption><b>Баня на участке.</b> Ставим на винтовые сваи, если плита не нужна. Так баню можно начать в любой сезон.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Вопросы ═══ -->
+<section class="faq" id="faq" aria-labelledby="faq-h">
+  <div class="wrap faq-grid">
+    <h2 id="faq-h">Что спрашивают на первой встрече</h2>
+    <div class="faq-list">
+      <details>
+        <summary>Можно начать стройку осенью или зимой?</summary>
+        <p>Каркас и брус можно: плиту заливаем до устойчивых морозов или с прогревом бетона, а каркас собирается в любую погоду. Газобетон кладём при плюсовой температуре, поэтому его лучше начинать с апреля.</p>
+      </details>
+      <details>
+        <summary>Работаете с ипотекой?</summary>
+        <p>Договор подряда с оплатой через эскроу-счёт подходит для ипотеки на ИЖС. Ставку и одобрение даёт банк. На демо-сайте это пример формулировки, а не условие конкретного банка.</p>
+      </details>
+      <details>
+        <summary>Сколько стоит проект и можно ли поменять планировку?</summary>
+        <p>Проекты с сайта адаптируем бесплатно: длину, перегородки, окна. Индивидуальный проект с нуля стоит от 900 ₽ за м², эта сумма вычитается из сметы, если строим мы.</p>
+      </details>
+      <details>
+        <summary>Как контролировать стройку, если я в городе?</summary>
+        <p>Каждую пятницу присылаем фотоотчёт по чек-листу этапа. На приёмку фундамента, каркаса и кровли приглашаем вас лично; можно прислать своего технадзора.</p>
+      </details>
+      <details>
+        <summary>Что с гарантией?</summary>
+        <p>В договоре: 5 лет на конструктив и кровлю, 2 года на инженерию и отделку. Сроки здесь пример для демо-сайта.</p>
+      </details>
+      <details>
+        <summary>Что, если смета вырастет по ходу?</summary>
+        <p>Цена этапа фиксируется до его начала. Если вы что-то меняете, подписываем доп. соглашение с новой суммой до того, как бригада начнёт.</p>
+      </details>
+    </div>
+  </div>
+</section>
+
+<!-- ═══ Следующий шаг ═══ -->
+<section class="contact" id="contact" aria-labelledby="c-h">
+  <div class="wrap c-grid">
+    <div class="c-steps">
+      <h2 id="c-h">Начнём с выезда на участок</h2>
+      <ol>
+        <li><b>Звонок</b><span>в течение рабочего дня: уточним участок и комплектацию</span></li>
+        <li><b>Выезд</b><span>посмотрим грунт, уклон, подъезд и соседей; бесплатно до 60 км от ЕКАД</span></li>
+        <li><b>Смета</b><span>по этапам, как на этой странице, за 3 рабочих дня</span></li>
+      </ol>
+      <figure class="area-map">
+        <svg viewBox="0 0 320 240" role="img" aria-labelledby="map-t">
+          <title id="map-t">Условная схема зоны работы вокруг Екатеринбурга</title>
+          <circle class="m-r2" cx="160" cy="120" r="112" />
+          <circle class="m-r1" cx="160" cy="120" r="56" />
+          <circle class="m-c" cx="160" cy="120" r="5" />
+          <text x="160" y="106" class="m-city">Екатеринбург</text>
+          <g class="m-t">
+            <circle cx="222" cy="116" r="3"/><text x="228" y="120">Берёзовский</text>
+            <circle cx="164" cy="166" r="3"/><text x="170" y="170">Арамиль</text>
+            <circle cx="150" cy="200" r="3"/><text x="156" y="204">Сысерть</text>
+            <circle cx="126" cy="66" r="3"/><text x="66" y="62">В. Пышма</text>
+            <circle cx="70" cy="112" r="3"/><text x="40" y="104">Первоуральск</text>
+            <circle cx="90" cy="168" r="3"/><text x="44" y="186">Полевской</text>
+            <circle cx="270" cy="96" r="3"/><text x="252" y="86">Асбест</text>
+          </g>
+          <text x="216" y="182" class="m-k">60 км</text>
+          <text x="248" y="224" class="m-k">120 км</text>
+        </svg>
+        <figcaption>Схема условная: расстояния примерные.</figcaption>
+      </figure>
+    </div>
+    <form class="form" id="lead" novalidate>
+      <p class="form-demo">Это демо-сайт: форма проверяет поля, но данные никуда не отправляются.</p>
+      <label class="fld"><span>Как к вам обращаться</span><input name="name" autocomplete="given-name" required minlength="2" maxlength="60"><em class="err" id="err-name"></em></label>
+      <label class="fld"><span>Телефон</span><input name="phone" type="tel" inputmode="tel" autocomplete="tel" required placeholder="+7 900 000-00-00"><em class="err" id="err-phone"></em></label>
+      <label class="fld"><span>Где участок</span><input name="place" maxlength="80" placeholder="Например, Сысерть или СНТ у Арамили"><em class="err" id="err-place"></em></label>
+      <label class="fld"><span>Что хотите построить</span><textarea name="config" id="lead-config" rows="3" maxlength="400"></textarea></label>
+      <fieldset class="fld fld-pick"><legend>Как удобнее связаться</legend>
+        <label><input type="radio" name="via" value="call" checked> Звонок</label>
+        <label><input type="radio" name="via" value="tg"> Telegram</label>
+        <label><input type="radio" name="via" value="wa"> WhatsApp</label>
+      </fieldset>
+      <label class="agree"><input type="checkbox" name="agree" required> Согласен на обработку данных для ответа на заявку<em class="err" id="err-agree"></em></label>
+      <button class="btn btn-p btn-wide" type="submit">Отправить заявку</button>
+      <div class="form-done" id="lead-done" hidden tabindex="-1"></div>
+    </form>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div class="ftr-brand">
+      <a class="logo" href="#top"><svg class="logo-mark" viewBox="0 0 24 40" aria-hidden="true"><path d="M12 0v19" /><path d="M12 19l7 9-7 11-7-11z" /></svg><span class="logo-word">Отвес</span></a>
+      <p>Каркасные, брусовые и газобетонные дома и бани под ключ. Екатеринбург, адрес условный.</p>
+      <p><a href="#contact">[ваш телефон]</a></p>
+    </div>
+    <nav class="ftr-nav" aria-label="Разделы в подвале">
+      <a href="#build">Как строим</a><a href="#config">Конструктор</a><a href="#projects">Проекты</a><a href="#turnkey">Под ключ</a><a href="#schedule">Сроки и оплата</a><a href="#faq">Вопросы</a>
+    </nav>
+    <div class="ftr-credits">
+      <p>Демо-проект для портфолио: компания, цены, сроки и контакты вымышлены. 3D-модель дома и все визуализации проектов построены на сайте в Three.js, это не фотографии реальных объектов.</p>
+      <p>Фото с Unsplash: <a href="https://unsplash.com/photos/a-wood-burning-stove-in-a-living-room-D-KyoOIZtmM" rel="noopener">Clay Banks</a> (гостиная), <a href="https://unsplash.com/photos/interior-of-a-modern-wooden-sauna-with-stone-heater-acIfmclr0fA" rel="noopener">Auroom Wellness</a> (парная), <a href="https://unsplash.com/photos/a-house-being-built-with-wooden-framing-dUYELbt-H-E" rel="noopener">Troy Mortier</a> (каркас), <a href="https://unsplash.com/photos/a-small-cabin-in-the-middle-of-a-forest-25VmaKsYifM" rel="noopener">Clay Banks</a> (баня). Шрифты: Fira Sans Extra Condensed, Golos Text.</p>
+    </div>
+  </div>
+</footer>
+
+</body>
+</html>
